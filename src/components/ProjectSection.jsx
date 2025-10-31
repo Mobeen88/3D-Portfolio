@@ -24,7 +24,7 @@ const ProjectSection = () => {
       title: "Worlds Collide",
       imageScr: "/images/WorldsCollide.jpg",
       link: "https://github.com/Mobeen88/Worlds-Collide",
-      description: ""
+      description: "The first game I created. A 2D hack and slash game"
     },
     
     {
@@ -32,20 +32,20 @@ const ProjectSection = () => {
       title: "P.E.T",
       imageScr: "/images/PET.png",
       link: "https://github.com/SaphFire76/P.E.T",
-      description: ""
+      description: "Collaborative project creating a pomodoro timer"
     },
     
     {
       id: 3,
-      title: "Origami",
-      imageScr: "/images/placeholder.png",
+      title: "Portfolio Project",
+      imageScr: "/images/Portfolio.png",
       link: "",
       description: ""
     },
 
     {
       id: 4,
-      title: "Sun",
+      title: "N/A",
       imageScr: "/images/placeholder.png",
       link: "",
       description: ""

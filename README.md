@@ -1,12 +1,47 @@
-# React + Vite
+# Mobeen's Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Welcome to my **personal portfolio website**, a showcase of my projects, skills, and creative work as a developer.  
+Built with smooth animations, 3D elements, and a clean responsive design, this site reflects both my **technical skillset** and **aesthetic sense** as a developer.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Development Stack
 
-## Expanding the ESLint configuration
+- **React** – Frontend framework  
+- **TailwindCSS** – Styling  
+- **GSAP** – Scroll and reveal animations  
+- **Spline** – Interactive 3D models  
+- **Framer Motion** – Motion transitions and UI effects  
+- **Vite** – Fast development build tool  
+- **HTML / CSS / JavaScript** – Core web technologies  
+- **Node.js** – Runtime for local development and tooling
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## Features
+
+- **Animated Hero Section** — Dynamic intro built with GSAP and Framer Motion  
+- **Horizontal Scrolling Projects Gallery** — Smooth transitions powered by GSAP ScrollTrigger  
+- **Interactive 3D Spline Integration** — Adds depth and interactivity to the experience  
+- **Responsive Design** — Fully optimized for desktop, tablet, and mobile  
+- **Fast Performance** — Built with Vite for instant hot reloads and optimized builds  
+- **Project Descriptions** — Toggle buttons that reveal project details with animations  
+
+---
+
+## Installation & Setup (For Local Use)
+
+If you'd like to run this project locally:
+
+```bash
+# Clone the repository
+git clone https://github.com/yourusername/your-repo-name.git
+
+# Navigate into the project folder
+cd your-repo-name
+
+# Install dependencies
+npm install
+
+# Start the development server
+npm run dev
